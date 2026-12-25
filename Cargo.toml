@@ -7,6 +7,10 @@ version = "0.1.0"
 edition = "2021"
 description = "Class syntax for Rust: fields, visibility, defaults and a generated constructor."
 license = "MIT"
+repository = "https://github.com/alexanderthegreat96/dth_class"
+readme = "README.md"
+keywords = ["class", "oop", "constructor", "inheritance", "macro"]
+categories = ["rust-patterns"]
 
 [dependencies]
 dth_class_macros = { version = "0.1.0", path = "dth_class_macros" }

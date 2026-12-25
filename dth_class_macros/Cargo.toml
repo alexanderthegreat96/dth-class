@@ -4,6 +4,10 @@ version = "0.1.0"
 edition = "2021"
 description = "Procedural macros behind the dth_class crate."
 license = "MIT"
+repository = "https://github.com/alexanderthegreat96/dth_class"
+readme = "README.md"
+keywords = ["class", "oop", "macro", "proc-macro", "inheritance"]
+categories = ["rust-patterns", "development-tools::procedural-macro-helpers"]
 
 [lib]
 proc-macro = true
