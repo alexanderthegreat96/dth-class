@@ -1,0 +1,7 @@
+error[E0308]: mismatched types
+ --> tests/ui/wrong_default_type.rs:5:19
+  |
+5 |         age: u8 = "zero",
+  |              --   ^^^^^^ expected `u8`, found `&str`
+  |              |
+  |              expected due to this

@@ -1,0 +1,5 @@
+error: field `name` is already inherited from `Base`
+  --> tests/ui/redeclare_inherited_field.rs:11:13
+   |
+11 |         pub name: String,
+   |             ^^^^

@@ -1,0 +1,5 @@
+error[E0616]: field `age` of struct `Dog` is private
+  --> tests/ui/private_field.rs:14:37
+   |
+14 |     println!("{} {}", dog.name, dog.age);
+   |                                     ^^^ private field

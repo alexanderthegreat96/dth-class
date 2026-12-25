@@ -1,0 +1,5 @@
+error: Rust has no `protected`; `pub(super)` or `pub(crate)` is the closest match
+ --> tests/ui/protected.rs:5:9
+  |
+5 |         protected name: String,
+  |         ^^^^^^^^^

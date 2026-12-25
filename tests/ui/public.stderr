@@ -1,0 +1,5 @@
+error: use `pub` instead of `public`
+ --> tests/ui/public.rs:5:9
+  |
+5 |         public name: String,
+  |         ^^^^^^

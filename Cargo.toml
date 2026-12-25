@@ -1,0 +1,15 @@
+[workspace]
+members = ["dth_class_macros"]
+
+[package]
+name = "dth_class"
+version = "0.1.0"
+edition = "2021"
+description = "Class syntax for Rust: fields, visibility, defaults and a generated constructor."
+license = "MIT"
+
+[dependencies]
+dth_class_macros = { version = "0.1.0", path = "dth_class_macros" }
+
+[dev-dependencies]
+trybuild = "1"

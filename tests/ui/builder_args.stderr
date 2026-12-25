@@ -1,0 +1,5 @@
+error: `#[builder]` does not take arguments
+ --> tests/ui/builder_args.rs:4:5
+  |
+4 |     #[builder(eager)]
+  |     ^^^^^^^^^^^^^^^^^

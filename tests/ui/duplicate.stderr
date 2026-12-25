@@ -1,0 +1,11 @@
+error: field `name` is already declared
+ --> tests/ui/duplicate.rs:7:9
+  |
+7 |         name: String,
+  |         ^^^^
+
+error: field `age` is already declared
+ --> tests/ui/duplicate.rs:8:9
+  |
+8 |         age: u8,
+  |         ^^^

@@ -1,0 +1,7 @@
+error: `greet` is inherited from `Base`; mark it `override` to replace it
+  --> tests/ui/shadow_inherited_method.rs:16:9
+   |
+16 | /         pub fn greet(&self) -> String {
+17 | |             String::new()
+18 | |         }
+   | |_________^

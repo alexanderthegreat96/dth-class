@@ -1,0 +1,8 @@
+error: `override` is only allowed in a class that `extends` another
+ --> tests/ui/override_without_extends.rs:7:18
+  |
+7 |           override fn greet(&self) -> String {
+  |  __________________^
+8 | |             format!("hi {}", self.name)
+9 | |         }
+  | |_________^

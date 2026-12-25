@@ -1,0 +1,5 @@
+error: expected `class`, not `struct`
+ --> tests/ui/struct_keyword.rs:4:9
+  |
+4 |     pub struct Dog {
+  |         ^^^^^^

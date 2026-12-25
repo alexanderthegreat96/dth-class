@@ -1,0 +1,8 @@
+error: `missing` does not override anything inherited from `Base`
+  --> tests/ui/override_nothing.rs:11:18
+   |
+11 |           override fn missing(&self) -> u8 {
+   |  __________________^
+12 | |             0
+13 | |         }
+   | |_________^

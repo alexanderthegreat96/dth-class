@@ -1,0 +1,5 @@
+error: `implements` is not supported yet; write a separate `impl Trait for Class` block
+ --> tests/ui/implements.rs:4:15
+  |
+4 |     class Dog implements Speak {
+  |               ^^^^^^^^^^

@@ -1,0 +1,5 @@
+error: fields are separated by `,`, not `;`
+ --> tests/ui/semicolon.rs:5:21
+  |
+5 |         name: String;
+  |                     ^

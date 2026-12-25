@@ -1,0 +1,5 @@
+error: cannot find macro `__dth_inherit_Animal` in this scope
+ --> tests/ui/extends_unknown_base.rs:8:23
+  |
+8 |     class Dog extends Animal {
+  |                       ^^^^^^
